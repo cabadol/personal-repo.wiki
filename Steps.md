@@ -1,7 +1,7 @@
-1. Create the *mvn-repo* branch:
+1. Create the *mvn-repo* branch:  
   `$ git checkout -b mvn-repo`
   `$ git push origin mvn-repo`  
-2. Add credentials in maven settings:
+2. Add credentials in maven settings:  
    ```xml
    <server>
       <id>github</id>
@@ -9,7 +9,7 @@
     </server>
    ```
    The password is the *oauth-token* generated in github->Settings->Applications->Personal Access Tokens  
-3. Create a *pom* with basic information:  
+3. Create a *pom* with basic information:    
    ```xml
    <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -58,6 +58,6 @@
         </repository>
     </distributionManagement>
 </project>
-   ```
-4. Deploy
+   ```  
+4. Deploy  
    `$ mvn clean deploy`
