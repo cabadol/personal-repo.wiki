@@ -1,5 +1,5 @@
 1. Create the *mvn-repo* branch:  
-  `$ git checkout -b mvn-repo`
+  `$ git checkout -b mvn-repo`  
   `$ git push origin mvn-repo`  
 2. Add credentials in maven settings:  
    ```xml
