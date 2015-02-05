@@ -1,11 +1,11 @@
 1. Create the *mvn-repo* branch:  
   `$ git checkout -b mvn-repo`  
   `$ git push origin mvn-repo`  
-2. Add credentials in maven settings:  
-        <server>  
+2. Add credentials in maven settings:
+   `<server>    
            <id>github</id>  
            <password>976f81e5fdea326153bd867e0d4ff0eb73e3102a</password>  
-        </server>  
+        </server>`
    
    The password is the *oauth-token* generated in github->Settings->Applications->Personal Access Tokens  
 3. Create a *pom* with basic information:    
