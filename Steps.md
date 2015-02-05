@@ -56,4 +56,15 @@
     `</distributionManagement>`  
 `</project>`  
 4. Deploy  
-   `$ mvn clean deploy`
+   `$ mvn clean deploy`  
+5. Add this branch as maven repository:  
+`<repositories>`  
+    `<repository>`  
+        `<id>YOUR-PROJECT-NAME-mvn-repo</id>`  
+        `<url>https://raw.github.com/YOUR-USERNAME/YOUR-PROJECT-NAME/mvn-repo/</url>`  
+        `<snapshots>`  
+            `<enabled>true</enabled>`  
+            `<updatePolicy>always</updatePolicy>`  
+        `</snapshots>`  
+    `</repository>`  
+`</repositories>`  
